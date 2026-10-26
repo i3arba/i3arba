@@ -97,15 +97,15 @@ An automated incident-response system for Web3 protocols. Consensus-based monito
 
 A multi-agent pipeline for manual smart contract review, running in an isolated environment where untrusted code has no host access. I benchmark it on past audit contests, including Ammplify, the contest Pashov's solidity-auditor publishes its results on. In a single pass it found 10 of 13 Highs, twice what Pashov's v3 found, and with a targeted depth pass it matched their three-pass v4 at 11 of 13 Highs and 23 of 36 findings overall. Across three more contests it found 25 of 33 judged findings. Pashov's numbers come from their own adjudication and mine from my own, so the comparison is close rather than exact.
 
-### Code review with AI agents
+### Foundry dev environment
 
-Every change I write goes through four read-only review agents in parallel, and every High they report is checked against the source before I act on it. Agents never commit, push or post, which is slower than letting them act but keeps me accountable for what ships.
+A project template that starts every Foundry repo with the guardrails I'd otherwise add by hand. Tests follow the Branching Tree Technique, with bulloak trees driving the unit and integration suites and handler-based invariant tests alongside them. CI runs tests, coverage, linting and Slither on every push, and git hooks enforce formatting and commit conventions before anything leaves the machine. It also ships a Claude Code setup with reviewer and test-writer agents, hooks that block dangerous commands, and skills for the BTT workflow, contract review and pre-deploy checks. The trade-off is weight, since a one-file experiment doesn't need any of this, so it pays off on projects headed for an audit.
 
 ### Smaller tools
 
 - A vulnerability-pattern knowledge base in Rust, served over MCP.
 - A Claude Code plugin that scaffolds a Foundry invariant suite from a design document, runs it and triages the failures.
-- A Foundry dev environment template with BTT-structured unit, integration and invariant tests, CI for coverage, linting and Slither, git hooks, and a Claude Code setup with reviewer and test-writer agents, guardrails and workflow skills.
+- A code review step that runs every change through four read-only agents in parallel, checks every High they report against the source, and leaves every commit, push and post to me.
 
 ---
 
