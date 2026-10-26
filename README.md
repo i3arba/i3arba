@@ -2,7 +2,7 @@
 
 <p align="center">Senior Smart Contract & Security Engineer · Cross-chain DeFi · Chainlink Developer Expert</p>
 
-I'm a smart contract and security engineer from Brazil. I build cross-chain DeFi infrastructure, then try to break it and prove it with invariants.
+I'm a smart contract and security engineer from Brazil. I build cross-chain DeFi infrastructure, try to break it and prove it with invariants.
 
 | | |
 |---|---|
@@ -19,11 +19,11 @@ I'm a smart contract and security engineer from Brazil. I build cross-chain DeFi
 
 These principles shape everything below.
 
-- Design before code. I write the design document first, with its invariants and failure modes, and sync it back once the code settles.
-- Remove before handling. I ask "can we remove this?" before "how do we handle this?", because deleting a feature removes a whole class of edge cases.
+- Design before code. I write the design document first, with its invariants and failure modes.
+- Remove before handling. I ask "can we remove this?" before "how do we handle this?", because deleting an unnecessary code removes a whole class of edge cases.
 - Tests that can fail. A test only counts if removing its premise breaks it, and expected values never come from the code under test.
 - The right layer for each claim. Unit tests guard single calls, integration tests cross real boundaries, and invariants cover state that builds up over many calls.
-- No defensive code without a known attack vector, since every line I add is one more line an auditor has to read.
+- No defensive code without a known attack vector, since every line I add is one more line an auditor has to read and wider risk surface.
 - AI assists, I decide. Agents review and attack my code, but every finding is checked against the source and nothing ships without my sign-off.
 
 ---
@@ -31,9 +31,9 @@ These principles shape everything below.
 ## Stack
 
 - Solidity, Foundry, BTT with bulloak, upgradeability, transient storage
-- Hyperlane, Chainlink CCIP, CCT, Functions, Automation, VRF, Data Feeds and CRE, xERC20 / ERC-7802
-- Echidna, Medusa, Recon / Chimera, Halmos, Slither, Aderyn
-- Rust, Go, TypeScript, Python, Shell
+- Hyperlane, Chainlink CCIP, CCT, VRF, Data Feeds and CRE, xERC20 / ERC-7802
+- Recon / Chimera, Slither, Aderyn
+- Go, JavaScript
 - Claude Code, multi-agent pipelines, MCP servers
 
 ---
