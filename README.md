@@ -6,7 +6,7 @@ I'm a smart contract and security engineer from Brazil. I build cross-chain DeFi
 
 | | |
 |---|---|
-| Current role | Solidity Developer (Team Lead) at a DeFi R&D firm |
+| Current role | Solidity Developer at a DeFi R&D firm |
 | Contribution | #1 committer on the protocol's main codebases, 120+ pull requests |
 | Peer review | ~90 pull requests reviewed |
 | Tech designs | 15+ as sole or primary author |
@@ -40,11 +40,11 @@ These principles shape everything below.
 
 ## Experience
 
-### Solidity Developer (Team Lead), DeFi R&D firm
+### Solidity Developer, DeFi R&D firm
 
 *Aug 2025 to present · remote*
 
-I lead a team building the next-generation, multi-chain protocol of a major DEX ecosystem, owning components from design document to production code.
+I build the next-generation, multi-chain protocol of a major DEX ecosystem, owning components from design document to production code.
 
 - Built the cross-chain layer, hub-and-spoke messaging over Hyperlane, and the protocol's xERC20 / ERC-7802 token.
 - Built the emissions system, from rate control and global caps to reward splitting and redemptions.
@@ -54,7 +54,7 @@ I lead a team building the next-generation, multi-chain protocol of a major DEX 
 
 ### Blockchain Developer, cross-chain bridging protocol
 
-*May to Aug 2024 · remote*
+*May to Sep 2024 · remote*
 
 I was on the core team of a protocol that delivered cross-chain USDC transfers in under 20 seconds, with Chainlink Functions confirming each transfer and liquidity pools fronting the funds while CCIP settled.
 
