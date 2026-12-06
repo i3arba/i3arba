@@ -40,7 +40,7 @@ These principles shape everything below.
 
 ## Experience
 
-### Solidity Developer, DeFi R&D firm
+### Solidity Developer, Foundational engineering company for frontier Web3 technologies
 
 *Aug 2025 to present · remote*
 
