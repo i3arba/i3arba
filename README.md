@@ -127,7 +127,14 @@ Self-taught, no CS degree.
 - 2023: Solidity, a first live protocol, Cyfrin Foundry Fundamentals.
 - 2024: Cyfrin Advanced Foundry, the Chainlink Bootcamp, Rust basics, smart contract hacking.
 - 2025: Advanced smart contract hacking, ZK with Noir, invariant fuzzing with Recon and Chimera.
-- 2026: Chainlink CRE and Go.
+
+### Currently learning
+
+In 2026 I'm learning Chainlink CRE and Go, one of the languages CRE workflows are written in. I'm learning Go in public through seven small Ethereum tools, each one reusing the last and adding a little, and I write every line myself from a step-by-step plan.
+
+- [ethkit](https://github.com/i3arba/ethkit) checks Ethereum addresses for typos and converts between wei, gwei and ether, all offline.
+- [ethquery](https://github.com/i3arba/ethquery) is a small version of Foundry's `cast` that asks a node for the latest block, an address's balance and the gas price, using only Go's standard library.
+- [ethwatch](https://github.com/i3arba/ethwatch), in progress, answers the same questions through go-ethereum, the main Go library for Ethereum, and adds watching new blocks as they arrive.
 
 ---
 
