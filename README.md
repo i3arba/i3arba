@@ -6,7 +6,7 @@ I'm a smart contract and security engineer from Brazil. I build cross-chain DeFi
 
 | | |
 |---|---|
-| Current role | Solidity Developer at a DeFi R&D firm |
+| Current role | Solidity Developer at a Foundational engineering for frontier tech |
 | Contribution | #1 committer on the protocol's main codebases, 120+ pull requests |
 | Peer review | ~90 pull requests reviewed |
 | Tech designs | 15+ as sole or primary author |
