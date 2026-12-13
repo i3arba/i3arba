@@ -6,11 +6,11 @@ I'm a smart contract and security engineer from Brazil. I build cross-chain DeFi
 
 | | |
 |---|---|
-| Current role | Solidity Developer at a Foundational engineering for frontier tech |
-| Contribution | #1 committer on the protocol's main codebases, 120+ pull requests |
+| Current role | Solidity Developer at Wonderland, foundational engineering for frontier Web3 technologies |
+| Contribution | 120+ pull requests on the protocol's main codebases |
 | Peer review | ~90 pull requests reviewed |
 | Tech designs | 15+ as sole or primary author |
-| Audit record | 5+ external audits on code I wrote or reviewed, zero High or Critical findings |
+| Audit record | 5+ external audits and a public Sherlock contest on code I wrote or reviewed, zero High or Critical findings |
 | Invariant fuzzing | Led the protocol-wide program, including cross-chain state |
 
 ---
@@ -30,37 +30,40 @@ These principles shape everything below.
 
 ## Stack
 
-- Solidity, Foundry, BTT with bulloak, upgradeability, transient storage
-- Hyperlane, Chainlink CCIP, CCT, VRF, Data Feeds and CRE, xERC20 / ERC-7802
-- Recon / Chimera, Slither, Aderyn
-- Go, JavaScript
+- Solidity, Foundry, BTT with bulloak, upgradeability (Transparent, UUPS, Diamond), transient storage
+- Hyperlane, Chainlink CCIP, CCT, CRE, Functions, Automation, VRF and Data Feeds, xERC20 / ERC-7802
+- Safe multisig, role-based access control
+- Stateful fuzzing, invariant and mutation testing, Slither, Aderyn
+- Go, plus basic Rust, Noir, JavaScript and TypeScript
 - Claude Code, multi-agent pipelines, MCP servers
 
 ---
 
 ## Experience
 
-### Solidity Developer, Foundational engineering company for frontier Web3 technologies
+### Solidity Developer, Wonderland
 
 *Aug 2025 to present · remote*
 
-I build the next-generation, multi-chain protocol of a major DEX ecosystem, owning components from design document to production code.
+I build the next-generation, multi-chain protocol of a top-3 DEX by trading volume, owning components from design document to production code.
 
 - Built the cross-chain layer, hub-and-spoke messaging over Hyperlane, and the protocol's xERC20 / ERC-7802 token.
-- Built the emissions system, from rate control and global caps to reward splitting and redemptions.
+- Built the emissions system, now running on 8+ chains, from rate control and global caps to reward splitting and redemptions.
 - Wrote the command modules of a Universal-Router-style router and cut its bytecode by 41% to fit under EIP-170.
 - Designed the multi-chain deployment system around deterministic CREATE3 addresses and resumable broadcasts.
 - Wrote 15+ technical designs whose format, with invariant lists and failure-mode analyses, became the team's reference.
+- Script protocol upgrades and privileged operations as multisig transactions, each prepared for review before signing.
+- Designing the monitoring of the protocol's cross-chain configuration updates.
 
-### Blockchain Developer, cross-chain bridging protocol
+### Blockchain Developer, Concero
 
 *May to Sep 2024 · remote*
 
-I was on the core team of a protocol that delivered cross-chain USDC transfers in under 20 seconds, with Chainlink Functions confirming each transfer and liquidity pools fronting the funds while CCIP settled.
+I was on the core team of Concero, whose Lanca bridge delivered cross-chain USDC transfers in under 20 seconds, with Chainlink Functions confirming each transfer and liquidity pools fronting the funds while CCIP settled.
 
-- Built the liquidity pools from scratch, a parent pool on Base with child pools on every other chain, along with the cross-chain deposit and withdrawal flows between them.
-- Worked across the rest of the codebase, from the orchestrator and bridge contracts to the JavaScript running inside Chainlink Functions.
-- Brought security practices and testing into the project, and my pool code passed two external audits with no High or Critical findings.
+- Built the liquidity pools from scratch, a parent pool on Base with child pools on 5 other chains, along with the cross-chain deposit and withdrawal flows between them.
+- Worked across the rest of the codebase, from the orchestrator and bridge contracts, upgradeable through Transparent and UUPS proxies, to the JavaScript running inside Chainlink Functions, and integrated a DEX aggregator across Uniswap, Sushi, Aerodrome and Velodrome.
+- Brought security practices and testing into the project, and my pool code passed two external audits, by Trail of Bits and Dedaub, with no High or Critical findings.
 
 ### Solidity developer and co-author, MyTrevo
 
@@ -81,7 +84,8 @@ I treat security as part of engineering rather than a final review, so it starts
 - Building invariant fuzzing campaigns end to end, from property specs to handlers and CI, including cross-chain state.
 - Measuring test strength with mutation testing and controlled experiments, not coverage alone.
 - Triaging audit findings with a failing proof of concept before any fix.
-- Competing in public audit contests, with a working Foundry proof of concept behind every submission.
+- Competing in public audit contests, with a Top 5 placement in a Cyfrin CodeHawks contest and a working Foundry proof of concept behind every submission.
+- Reporting valid findings through private disclosure to Chainlink BUILD member protocols.
 
 ---
 
@@ -116,7 +120,8 @@ I learned by teaching, and I'm a Chainlink Developer Expert.
 - A three-level Solidity curriculum in Portuguese, from introduction to advanced Foundry.
 - A Chainlink course across five products, with deliberately flawed contracts for students to fix.
 - A security workshop on the OWASP Smart Contract Top 10, with exploit-then-fix exercises.
-- Workshops, translations and technical support for the Chainlink community.
+- Lead instructor of the first Ethereum Developer Pack cohort in Brazil, 50 students over 6 months, where a team of 5 won the Modular Carnival hackathon before the course ended.
+- Workshops on every Chainlink solution, many on YouTube, plus hackathon judging, translations and technical support for the Chainlink community.
 
 ---
 
@@ -126,7 +131,7 @@ Self-taught, no CS degree.
 
 - 2023: Solidity, a first live protocol, Cyfrin Foundry Fundamentals.
 - 2024: Cyfrin Advanced Foundry, the Chainlink Bootcamp, Rust basics, smart contract hacking.
-- 2025: Advanced smart contract hacking, ZK with Noir, invariant fuzzing with Recon and Chimera.
+- 2025: Advanced smart contract hacking, ZK with Noir, invariant fuzzing with Recon and Chimera, the Chainlink Developer Expert certifications, and the first cohort of the Brazilian Ethereum Core Program (zero-knowledge proofs, cryptography).
 
 ### Currently learning
 
